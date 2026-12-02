@@ -31,6 +31,8 @@
 
 ## About me
 
+DISCLAIMER: Anything that I have made with AI has Claude as a contributor. If it doesn't, assume it's made entirely by me (cause it is)
+
 I'm a backend developer who specializes in **Python**, and I'm currently learning **Rust**
 to use in future projects. My main interests right now are:
 
