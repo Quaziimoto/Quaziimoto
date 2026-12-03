@@ -31,7 +31,7 @@
 
 ## About me
 
-DISCLAIMER: Anything that I have made with AI has Claude as a contributor. If it doesn't, assume it's made entirely by me (cause it is). My main vibecoded project as of right now is [walldeck](https://github.com/Quaziimoto/walldeck), an all-in-one homelab monitoring software that allows you to implement local AI into homelab management.
+DISCLAIMER: Anything that I have made with AI has Claude as a contributor. If it doesn't, assume it's made entirely by me (cause it is). My main vibecoded project as of right now is [Garrix](https://github.com/Quaziimoto/walldeck), an all-in-one homelab monitoring software that allows you to implement local AI into homelab management.
 
 I'm a backend developer who specializes in **Python**, and I'm currently learning **Rust**
 to use in future projects. My main interests right now are:
